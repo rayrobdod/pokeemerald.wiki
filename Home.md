@@ -1,16 +1,21 @@
 Currently, these branches are based on pret pokeemerald,
-but the [rhh-expansion](https://github.com/rh-hideout/pokeemerald-expansion) doesn't really touch this stuff, so these should merge cleanly into an expansion-based project
+but the [rhh-expansion](https://github.com/rh-hideout/pokeemerald-expansion) doesn't really touch this stuff,
+so these should merge cleanly into an expansion-based project
 
 ## Individual Features:
 
-### [battle_transition/tpp_host](https://github.com/rayrobdod/pokeemerald/tree/battle_transition/tpp_host)
+### Battle transitions
 
-- Adds a battle transition similar to the one that marks a host battle in twitch play's pokemon's gen 1 and 2 hacks
-- Changing `GetTrainerBattleTransition` to use this is left to the user 
+[battle_transition/base](https://github.com/rayrobdod/pokeemerald/tree/battle_transition/base) is a refactoring
+that allows the other `battle_transition` branches to merge cleanly with eachother.
 
-![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition_tpphost.gif)
+The other battle_transition branches add transitions. Changing `battle_setup.c` to use these new transitions is left to the user
 
-(If I do create other battle transitions, I'd like to provide them a-la-carte, but I'm not sure if that would just make things harder for users without much benefit)
+| branch / constant | image | description |
+| --- | --- | --- |
+| [battle_transition/tpp_host](https://github.com/rayrobdod/pokeemerald/tree/battle_transition/tpp_host) <br/> B_TRANSITION_TPP_HOST | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition_tpphost.gif) | mimics the transition used to mark host battles in Twitch Plays Pokémon's gen 1 and 2 hacks. |
+| [battle_transition/swords_justice](https://github.com/rayrobdod/pokeemerald/tree/battle_transition/swords_justice) <br/> B_TRANSITION_SWORDS_OF_JUSTICE | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition_swords_justice.gif) | mimics the first half of the transition used by the swords of justice in Black and White. The screen-glass shattering half may be added later. The cutting sound effects may be added later. |
+
 
 ### [image2tiles](https://github.com/rayrobdod/pokeemerald/tree/image2tiles) and [sharedRegionMap](https://github.com/rayrobdod/pokeemerald/tree/sharedRegionMap)
 
