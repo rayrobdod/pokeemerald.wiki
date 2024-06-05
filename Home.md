@@ -17,12 +17,12 @@ The other battle_transition branches add transitions. Changing `battle_setup.c` 
 | [battle_transition/swords_justice](https://github.com/rayrobdod/pokeemerald/tree/battle_transition/swords_justice) <br/> B_TRANSITION_SWORDS_OF_JUSTICE | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition_swords_justice.gif) | mimics the first half of the transition used by the swords of justice in Black and White. The screen-glass shattering half may be added later. The cutting sound effects may be added later. |
 
 
-### [image2tiles](https://github.com/rayrobdod/pokeemerald/tree/image2tiles) and [sharedRegionMap](https://github.com/rayrobdod/pokeemerald/tree/sharedRegionMap)
+### [image2tiles](https://github.com/rayrobdod/pokeemerald/tree/image2tiles) and [shared_region_map](https://github.com/rayrobdod/pokeemerald/tree/shared_region_map)
 
 - image2tiles adds a same-named tool that converts an image into a tilemap and tileset
 - image2tiles converts the pokenav region map to a plain file, and uses the tool to generate a tilemap and tileset.
   This branch is compare-OK
-- sharedRegionMap, in addition to the above, also generates the pokedex region map's tilemap and tileset from this same file.
+- shared_region_map, in addition to the above, also generates the pokedex region map's tilemap and tileset from this same file.
   This branch is NOT compare-OK
 
 ### [easy_chat](https://github.com/rayrobdod/pokeemerald/tree/easy_chat)
