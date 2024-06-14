@@ -13,8 +13,10 @@ The other battle_transition branches add transitions. Changing `battle_setup.c` 
 
 | branch / constant | image | description |
 | --- | --- | --- |
-| [battle_transition/tpp_host](https://github.com/rayrobdod/pokeemerald/tree/battle_transition/tpp_host) <br/> B_TRANSITION_TPP_HOST | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition_tpphost.gif) | mimics the transition used to mark host battles in Twitch Plays Pokémon's gen 1 and 2 hacks. |
-| [battle_transition/swords_justice](https://github.com/rayrobdod/pokeemerald/tree/battle_transition/swords_justice) <br/> B_TRANSITION_SWORDS_OF_JUSTICE | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition_swords_justice.gif) | mimics the first half of the transition used by the swords of justice in Black and White. The screen-glass shattering half may be added later. The cutting sound effects may be added later. |
+| [battle_transition/tpp_host](https://github.com/rayrobdod/pokeemerald/tree/battle_transition/tpp_host) <br/> B_TRANSITION_TPP_HOST | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/tpphost.gif) | mimics the transition used to mark host battles in Twitch Plays Pokémon's gen 1 and 2 hacks. |
+| [battle_transition/swords_justice](https://github.com/rayrobdod/pokeemerald/tree/battle_transition/swords_justice) <br/> B_TRANSITION_SWORDS_OF_JUSTICE | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/swords_justice.gif) | mimics the first half of the transition used by the swords of justice in Black and White. The screen-glass shattering half may be added later. |
+| [battle_transition/vertical_folds](https://github.com/rayrobdod/pokeemerald/tree/battle_transition/vertical_folds) <br/> B_TRANSITION_VERTICAL_FOLDS | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/vertical_folds.gif) | |
+| [battle_transition/vertical_folds](https://github.com/rayrobdod/pokeemerald/tree/battle_transition/vertical_folds) <br/> B_TRANSITION_VERTICAL_FOLDS_CENTERED | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/vertical_folds_centered.gif) | The above pivots around the top edge of each row; this one pivots around the middle of each row |
 
 
 ### [image2tiles](https://github.com/rayrobdod/pokeemerald/tree/image2tiles) and [shared_region_map](https://github.com/rayrobdod/pokeemerald/tree/shared_region_map)
