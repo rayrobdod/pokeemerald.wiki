@@ -44,7 +44,7 @@ Uses [SuperFamiconv](https://github.com/Optiroc/SuperFamiconv), and assumes it i
 > The current version will not merge cleanly with that version.
 > I figured that a merge conflict would be better than the `image2tiles` tool disappearing during a pull
 
-### [technique_manual](https://github.com/rayrobdod/pokeemerald/compare/7fc758de54b90aeabef06e96aef2758c01920e30...technique_manual)
+### [technique_manual](https://github.com/rayrobdod/pokeemerald/compare/expansion/1.9.0...technique_manual)
 
 A system where each teachable move has a set of associated research tasks, and completing a move's research tasks allows the player to teach the move to compatible Pokémon
 
