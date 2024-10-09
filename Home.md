@@ -5,13 +5,13 @@ Those branches should merge relatively cleanly into either a pret-based project 
 
 ## Tools
 
-### [run_increment_length](https://github.com/rayrobdod/pokeemerald/compare/master...run_increment_length)
+### [run_increment_length](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:run_increment_length)
 
 A compression algorithm that seems to work fairly well for tilemaps
 
 ## Refactorings
 
-### [battle_transition](https://github.com/rayrobdod/pokeemerald/compare/master...battle_transition/base)
+### [battle_transition](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:battle_transition/base)
 
 a refactoring that allows [branches that add battle transitions](#battle-transitions) to merge cleanly with eachother.
 
@@ -33,11 +33,11 @@ Changing `battle_setup.c` to use these new transitions is left to the user
 | [battle_transition/horizontal_folds](https://github.com/rayrobdod/pokeemerald/compare/battle_transition/base...battle_transition/horizontal_folds) <br/> B_TRANSITION_HORIZONTAL_FOLDS_CENTERED | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/horizontal_folds_centered.gif) |  |
 | [battle_transition/inverse](https://github.com/rayrobdod/pokeemerald/compare/battle_transition/base...battle_transition/inverse) <br/> B_TRANSITION_INVERSE_ANGLED_WIPES | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/inverse_angled_wipes.gif) | Hue-rotates the entire palette during the intro, potentially for an inverse-battle. <br/> This branch introduces a new `sTasks_Intro` rather than a `sTasks_Main`, and so can be combined with other transitions. `B_TRANSITION_INVERSE_ANGLED_WIPES` is showing the inverse intro combined with the `B_TRANSITION_ANGLED_WIPES` main. |
 
-### [nameplate_and_mugshot](https://github.com/rayrobdod/pokeemerald/compare/master...nameplate_and_mugshot)
+### [nameplate_and_mugshot](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:nameplate_and_mugshot)
 
 A nameplate and mugshot system
 
-### [shared_region_map](https://github.com/rayrobdod/pokeemerald/compare/master...shared_region_map)
+### [shared_region_map](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:shared_region_map)
 
 Generate both the Pokédex region map and the Pokénav region map from the same image.
 Uses [SuperFamiconv](https://github.com/Optiroc/SuperFamiconv), and assumes it is installed on the path
@@ -47,7 +47,7 @@ Uses [SuperFamiconv](https://github.com/Optiroc/SuperFamiconv), and assumes it i
 > The current version will not merge cleanly with that version.
 > I figured that a merge conflict would be better than the `image2tiles` tool disappearing during a pull
 
-### [technique_manual](https://github.com/rayrobdod/pokeemerald/compare/expansion/1.9.0...technique_manual)
+### [technique_manual](https://github.com/rh-hideout/pokeemerald-expansion/compare/master...rayrobdod:pokeemerald:technique_manual)
 
 A system where each teachable move has a set of associated research tasks, and completing a move's research tasks allows the player to teach the move to compatible Pokémon
 
