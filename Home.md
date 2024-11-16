@@ -51,5 +51,8 @@ Uses [SuperFamiconv](https://github.com/Optiroc/SuperFamiconv), and assumes it i
 
 A system where each teachable move has a set of associated research tasks, and completing a move's research tasks allows the player to teach the move to compatible Pokémon
 
+https://github.com/user-attachments/assets/924e5cb7-7d42-4ac4-a401-186baad632a1
+<!-- https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/technique_manual.mp4 -->
+
 > [!NOTE]
 > Since expansion does completely rewrite how to check whether a move is tutorable, this branch is based on expansion.
