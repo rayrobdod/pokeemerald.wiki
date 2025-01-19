@@ -5,6 +5,14 @@ Those branches should merge relatively cleanly into either a pret-based project 
 
 ## Tools
 
+### [diff_filter](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:diff_filter)
+
+Enables the `Diff8bitUnFilterWram`, `Diff8bitUnFilterVram` and `Diff16bitUnFilter` syscalls,
+and implements filtering and unfiltering to and from the formats used by these syscalls in `gbagfx`.
+
+Tilemaps especially tend to compress better after a delta filter.
+As an arbitrary example: `graphics/intro/scene_1/bg0_map.bin.lz` is 948 bytes, while `graphics/intro/scene_1/bg0_map.bin.diff16.lz` is 416 bytes.
+
 ### [run_increment_length](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:run_increment_length)
 
 A compression algorithm that seems to work fairly well for tilemaps
@@ -32,6 +40,10 @@ Changing `battle_setup.c` to use these new transitions is left to the user
 | [battle_transition/horizontal_folds](https://github.com/rayrobdod/pokeemerald/compare/battle_transition/base...battle_transition/horizontal_folds) <br/> B_TRANSITION_HORIZONTAL_FOLDS | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/horizontal_folds.gif) | |
 | [battle_transition/horizontal_folds](https://github.com/rayrobdod/pokeemerald/compare/battle_transition/base...battle_transition/horizontal_folds) <br/> B_TRANSITION_HORIZONTAL_FOLDS_CENTERED | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/horizontal_folds_centered.gif) |  |
 | [battle_transition/inverse](https://github.com/rayrobdod/pokeemerald/compare/battle_transition/base...battle_transition/inverse) <br/> B_TRANSITION_INVERSE_ANGLED_WIPES | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/inverse_angled_wipes.gif) | Hue-rotates the entire palette during the intro, potentially for an inverse-battle. <br/> This branch introduces a new `sTasks_Intro` rather than a `sTasks_Main`, and so can be combined with other transitions. `B_TRANSITION_INVERSE_ANGLED_WIPES` is showing the inverse intro combined with the `B_TRANSITION_ANGLED_WIPES` main. |
+
+### [town map](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:town_map)
+
+Implements a field effect for the Town Map item that displays the region map.
 
 ### [nameplate_and_mugshot](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:nameplate_and_mugshot)
 
