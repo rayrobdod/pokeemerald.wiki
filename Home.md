@@ -13,10 +13,6 @@ and implements filtering and unfiltering to and from the formats used by these s
 Tilemaps especially tend to compress better after a delta filter.
 As an arbitrary example: `graphics/intro/scene_1/bg0_map.bin.lz` is 948 bytes, while `graphics/intro/scene_1/bg0_map.bin.diff16.lz` is 416 bytes.
 
-### [run_increment_length](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:run_increment_length)
-
-A compression algorithm that seems to work fairly well for tilemaps
-
 ## Refactorings
 
 ### [battle_transition](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:battle_transition/base)
