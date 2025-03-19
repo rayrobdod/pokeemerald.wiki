@@ -18,12 +18,21 @@ As an arbitrary example: `graphics/intro/scene_1/bg0_map.bin.lz` is 948 bytes, w
 ### [battle_transition](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:battle_transition/base)
 
 a refactoring that allows [branches that add battle transitions](#battle-transitions) to merge cleanly with eachother.
+It does not itself add any functionality - to the point that it is still `pokeemerald.gba: OK`.
+Each of the individual battle transition branches incorporate this branch, so this does not have to be merged separately.
 
-Expansion did perform a light touch on battle transitions in merging the base mugshot transitions; the branch `battle_transition/base-expansion` resolves this conflict.
+Expansion did perform a light touch on battle transitions in combining the base mugshot transitions;
+the branch `battle_transition/base-expansion` resolves the conflict.
+If you're working on expansion, you'll want to merge `battle_transition/base-expansion` branch before the branches that add a transition
+so that you don't have to deal with that conflict.
 
 ## Features:
 
 ### Battle transitions
+
+If you're working on expansion, you'll want to merge `battle_transition/base-expansion` branch before these branches
+so that you don't have to deal with the conflict between my refactor that allows these branches to merge cleanly
+and expansion's refactor that merges the mugshot transitions.
 
 Changing `battle_setup.c` to use these new transitions is left to the user
 
