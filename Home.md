@@ -74,3 +74,23 @@ https://github.com/user-attachments/assets/924e5cb7-7d42-4ac4-a401-186baad632a1
 
 > [!NOTE]
 > Since expansion does completely rewrite how to check whether a move is tutorable, this branch is based on expansion.
+
+### [dynamic_decorations](https://github.com/rh-hideout/pokeemerald/compare/master...rayrobdod:pokeemerald:dynamic_decorations)
+
+Builds secret base decoration tilesets and metatiles dynamically
+
+BG decorations (i.e. not dolls or cushions) no longer have tiles in the `secret_base` primary
+and are not represented as a list of metatile ids.
+Instead, a decoration is represented as a independent tileset and a metatile list.
+When in a secret base, the tilesets and metatiles of the decorations in the current secret base
+will be combined to form the tileset and metatiles of the secret base.
+
+The benefit of this refactor is that the variety of decorations and how those decorations can be placed
+is no longer limited by tiles per tileset and metatiles per tileset.
+The tradeoff is that the number of decorations active at once is limited by those factors instead -
+however the vanilla 16 decoration limit still comfortably fits in a tileset.
+
+![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/dynamic_decorations.png)
+
+
+<!-- https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/dynamic_decorations_bedroom.mp4 -->
