@@ -69,6 +69,9 @@ Uses [SuperFamiconv](https://github.com/Optiroc/SuperFamiconv), and assumes it i
 
 A system where each teachable move has a set of associated research tasks, and completing a move's research tasks allows the player to teach the move to compatible Pokémon
 
+This is largely inspired by and an attempt to implement the first half of
+[*Pokemaniacal*'s "If I Were In Charge: Teach Pokémon to understand the power that’s inside"](https://pokemaniacal.com/2013/07/02/if-i-were-in-charge-teach-pokemon-to-understand/)
+
 https://github.com/user-attachments/assets/924e5cb7-7d42-4ac4-a401-186baad632a1
 <!-- https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/technique_manual.mp4 -->
 
