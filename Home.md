@@ -55,6 +55,11 @@ Implements a field effect for the Town Map item that displays the region map.
 
 A nameplate and mugshot system
 
+### [tri_attack_multistrike](https://github.com/rh-hideout/pokeemerald-expansion/compare/master...rayrobdod:pokeemerald:tri_attack_multistrike)
+
+Converts Tri Attack into a multi-strike move,
+in which the first strike is fire type and can burn, the second strike is ice type and can freeze, and the third strike is electric type and can paralyze.
+
 ### [shared_region_map](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:shared_region_map)
 
 Generate both the Pokédex region map and the Pokénav region map from the same image.
@@ -78,7 +83,7 @@ https://github.com/user-attachments/assets/924e5cb7-7d42-4ac4-a401-186baad632a1
 > [!NOTE]
 > Since expansion does completely rewrite how to check whether a move is tutorable, this branch is based on expansion.
 
-### [dynamic_decorations](https://github.com/rh-hideout/pokeemerald/compare/master...rayrobdod:pokeemerald:dynamic_decorations)
+### [dynamic_decorations](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:dynamic_decorations)
 
 Builds secret base decoration tilesets and metatiles dynamically
 
