@@ -98,8 +98,9 @@ is no longer limited by tiles per tileset and metatiles per tileset.
 The tradeoff is that the number of decorations active at once is limited by those factors instead -
 however the vanilla 16 decoration limit still comfortably fits in a tileset.
 
+Also has a [supplemental branch containing new decorations](https://github.com/rayrobdod/pokeemerald/compare/dynamic_decorations...rayrobdod:pokeemerald:dynamic_decorations-newdecor)
+
 ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/dynamic_decorations.png)
 
 https://github.com/user-attachments/assets/c48ef65b-78ff-469d-98cb-f19bc380f819
 <!-- https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/dynamic_decorations_bedroom.mp4 -->
-
