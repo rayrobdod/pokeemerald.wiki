@@ -60,6 +60,9 @@ A nameplate and mugshot system
 Converts Tri Attack into a multi-strike move,
 in which the first strike is fire type and can burn, the second strike is ice type and can freeze, and the third strike is electric type and can paralyze.
 
+> [!NOTE]
+> this branch is based on expansion.
+
 ### [shared_region_map](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:shared_region_map)
 
 Generate both the Pokédex region map and the Pokénav region map from the same image.
