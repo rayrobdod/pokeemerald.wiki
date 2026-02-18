@@ -5,6 +5,21 @@ Those branches should merge relatively cleanly into either a pret-based project 
 
 ## Tools
 
+### [compress_frit](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:compress_frit)
+
+Many tilemaps consist of one or two tiles used many times and many tiles used once.
+In addition, automatically generated tileset/tilemap pairs,
+such as those made by "Tilemap Studio"'s `Image to Tiles` tool or by "SuperFamiconV",
+order tiles in order of first use.
+In its purest form, this results in a tilemap whose sequence consists of
+a counting sequence alternating with a constant sequence.
+A delta-and-sliding-window compression is good at compressing a counting sequence part
+and is good at compressing a constant sequence part,
+but is bad at compressing the transition since the delta at each transition will be a different number.
+
+This branch implements a lossless compressed data format
+which is tuned to the types of tilemaps described above.
+
 ### [diff_filter](https://github.com/pret/pokeemerald/compare/master...rayrobdod:pokeemerald:diff_filter)
 
 Enables the `Diff8bitUnFilterWram`, `Diff8bitUnFilterVram` and `Diff16bitUnFilter` syscalls,
