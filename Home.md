@@ -58,6 +58,7 @@ Changing `battle_setup.c` to use these new transitions is left to the user
 | B_TRANSITION_GALAR_GYM_WATER | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/galar_gym_water.gif) | \[bg0\] <br/> mimics the entering-a-gym transition from SwSh |
 | B_TRANSITION_GALAR_GYM_ROCK | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/galar_gym_rock.gif) | \[bg0\] <br/> mimics the entering-a-gym transition from SwSh |
 | B_TRANSITION_POKEBALL_GROW_SPLIT | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/pokeball_grow_split.gif) | \[bg0\] <br/> mimics a normal trainer battle transition from DPP |
+| B_TRANSITION_ENVIRONMENT_SHRINK | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/environment_shrink.gif) | mimics RBY's lower-leveled in-dungeon trainer battle transition |
 
 * \[bg0\] - Uses BG0. May abruptly overwrite textboxes or other UI. The intro task `Task_IntroWithClearBg0` from `battle_transition/refactored_intro` clears BG0 during a solid-gray frame of the flashes, which may be less jarring.
 * \[bldcnt\] - Uses hardware blends. Will interfere with expansion's overworld shadows.
