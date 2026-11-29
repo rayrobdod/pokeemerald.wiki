@@ -59,6 +59,9 @@ Changing `battle_setup.c` to use these new transitions is left to the user
 | B_TRANSITION_GALAR_GYM_ROCK | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/galar_gym_rock.gif) | \[bg0\] <br/> mimics the entering-a-gym transition from SwSh |
 | B_TRANSITION_POKEBALL_GROW_SPLIT | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/pokeball_grow_split.gif) | \[bg0\] <br/> mimics a normal trainer battle transition from DPP |
 | B_TRANSITION_ENVIRONMENT_SHRINK | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/environment_shrink.gif) | mimics RBY's lower-leveled in-dungeon trainer battle transition |
+| B_TRANSITION_SQUARE5X5_CHECKER_DOUBLE_CLOCK | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/square5x5_double_clock.gif) | mimics Mario Party 8's scene transitions |
+| B_TRANSITION_SQUARE5X5_LAYERED_QUARTERCLOCK | ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/square5x5_layered_quarter_clock.gif) | mimics Mario Party 8's scene transitions |
+| B_TRANSITION_AIRBRUSH_TILE_WITH_RED_TINT_AND_GSC_POKEBALL |  ![](https://raw.githubusercontent.com/wiki/rayrobdod/pokeemerald/battle_transition/airbrush_tile_gsc_pokeball.gif) | \[bg0\] <br/> mimics a wild trainer transition from GSC. <br/> This uses a new `sTasks_Intro`. The sample shows the new intro with the `B_TRANSITION_AIRBRUSH_TILE` main. |
 
 * \[bg0\] - Uses BG0. May abruptly overwrite textboxes or other UI. The intro task `Task_IntroWithClearBg0` from `battle_transition/refactored_intro` clears BG0 during a solid-gray frame of the flashes, which may be less jarring.
 * \[bldcnt\] - Uses hardware blends. Will interfere with expansion's overworld shadows.
